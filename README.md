@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi 👋, I'm Gurwinder Singh
 
-<!--
-**gogijawanda/gogijawanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Full Stack Developer | Problem Solver
+- 🎓 Pursuing MCA at Chandigarh University.
+- 💻 Passionate about web development and problem-solving.
+- 🚀 Currently building CompileX.
+- 🌱 Exploring backend development, Docker and AI integration.
+- 🧠 Practising Data Structures and Algorithms in Java.
+- 🐧 Linux enthusiast and former state-level athlete.
+Tech Stack: Java, JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL, Git and Docker.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always learning, building and improving.
